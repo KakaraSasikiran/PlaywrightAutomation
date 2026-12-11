@@ -1,0 +1,45 @@
+{
+  "cookies": [
+    {
+      "name": "AC_SF_8CEFDA09D5",
+      "value": "87b2c641d7d0201711def1bb29873941",
+      "domain": "automationteststore.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "language",
+      "value": "en",
+      "domain": "automationteststore.com",
+      "path": "/",
+      "expires": 1799592792.354442,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "currency",
+      "value": "USD",
+      "domain": "automationteststore.com",
+      "path": "/",
+      "expires": 1799592792.354492,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "customer",
+      "value": "RXg5V2Fvc1FIQ0ZZbUdycDFoUStZd1RyNGJndStIdTB4ck1aYTQzSy9NS3NtZzhBWUZaaVl2TzFaZEdUbmRQZjZ6VVFpTE9XQXBQUUtKQzJ4eElOZ1cxejgvczcyU3RoSHdveStrVnNyTXYvZFQvNnJrd05ZZi9xZ1BRRU1hNUdJbUJ3bEp1MEgxTGZOUzgvM2dHTE1BPT06OlWUV-6SH2ZWLbN2933svRY%3D",
+      "domain": "automationteststore.com",
+      "path": "/",
+      "expires": 1828536794.510729,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    }
+  ],
+  "origins": []
+}
